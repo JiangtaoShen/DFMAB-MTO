@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Experiment outputs (raw run data is not part of the repository)
+Data/
+Results/
+*.pkl
+*.log
+
+# Secrets and local settings
+.env
+*.key
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
